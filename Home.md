@@ -20,7 +20,7 @@ Showcase\
 ![](https://i.imgur.com/QK7Ho83.png)
 
 # Commands & Permissions
-The main command of the plugins is `/lightningrush`, or `/lrush` for short.
+The main command of the plugin is `/lightningrush`, or `/lrush` for short.
 ### Player commands
 - /lrush join \<gameId> — Joins the queue of the Game. — `no permission`
 ### Admin commands
