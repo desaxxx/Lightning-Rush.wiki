@@ -22,7 +22,7 @@ Showcase\
 # Commands & Permissions
 The main command of the plugin is `/lightningrush`, or `/lrush` for short.
 ### Player commands
-- /lrush join \<gameId> — Joins the queue of the Game. — `no permission`
+- /lrush join \<gameId> — Joins the queue of the Game. — `no permission required`
 ### Admin commands
 - /lrush setcenter \<gameId> — Set the center location of the Game. — `lightningrush.command.center`
 - /lrush skipwave \<gameId> — Skip the current weather wave of the Game. — `lightningrush.command.wave`
