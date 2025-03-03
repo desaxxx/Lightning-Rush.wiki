@@ -19,6 +19,15 @@ scoreboard:
 Showcase\
 ![](https://i.imgur.com/QK7Ho83.png)
 
+# Placeholders (PlaceholdersAPI)
+Placeholders will appear **N/A** if the viewer player is not in a game.
+- %lightningrush_gamestate% — Idle/Playing
+- %lightningrush_gametime% — Time elapsed since game start
+- %lightningrush_weatherwave% — Clear/Lightning
+- %lightningrush_waveelapsedtime% — Time elapsed since wave start
+- %lightningrush_waveduration% — Duration of the current wave
+- %lightningrush_players% — Amount of players in the game.
+
 # Commands & Permissions
 The main command of the plugin is `/lightningrush`, or `/lrush` for short.
 ### Player commands
